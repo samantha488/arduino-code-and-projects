@@ -27,7 +27,7 @@ void loop() {
 
   digitalWrite(trigPin, LOW);
 
-  unsigned long duration = pulseIn(echoPin, HIGH, 30000);
+  unsigned long duration = pulseIn(echoPin, HIGH, 30000);//30000 means in microseconds
 
   float distance = duration * 0.0343 / 2;
 
